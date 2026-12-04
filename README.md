@@ -1,6 +1,6 @@
 # Ranjeet-Sharma
 # 💫 About Me:
-Aspiring Data Analyst 📈 | Excel • SQL • Python • Power BI | Based in Qatar 🌍 | Open to opportunities
+Aspiring Data Analyst 📈 | Excel • SQL • Python • Power BI | Tableau | Based in Qatar 🌍 | Open to opportunities
 
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/Ranjeet-Sharma) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Ranjeet Kumar Sharma ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/elc.ranjeet) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ranjeet-sharma093/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://kanvas-studio-landing-3603.app.orvisai.com/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@DataAnalystwithRanjeet) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ranjeet Kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ranjeetsharma094@gmail.com) 
