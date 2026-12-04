@@ -1,6 +1,6 @@
 # Ranjeet-Sharma
 # 💫 About Me:
-Aspiring Data Analyst 📈 Skills: Excel <br>| SQL | Python | Power BI <br>💡 Passionate about Data Analytics <br>& Business Intelligence <br>🌍 Based in Qatar | Open to
+Aspiring Data Analyst 📈 Skills: Excel <br>| SQL | Python | Power BI <br>💡 Passionate about Data Analytics <br>& Business Intelligence <br>🌍 Based in Qatar 
 
 
 ## 🌐 Socials:
